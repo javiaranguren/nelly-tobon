@@ -99,11 +99,11 @@ h2 em{font-style:normal;-webkit-box-decoration-break:clone;box-decoration-break:
 .hero .datos b{display:block;font:400 26px/1.1 var(--display);color:var(--oro-claro);margin-bottom:2px}
 .arco{position:relative;justify-self:center;width:min(430px,100%);aspect-ratio:9/14}
 .arco .marco{position:absolute;inset:0;border-radius:999px 999px 14px 14px;overflow:hidden;background:#111;box-shadow:0 60px 120px -40px rgba(0,0,0,.9)}
-.arco .marco img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform-origin:45% 30%;animation:acerca 22s ease-in-out infinite alternate}
-@keyframes acerca{from{transform:scale(1)}to{transform:scale(1.09)}}
+.arco .marco img{width:100%;height:100%;object-fit:cover;object-position:50% 100%;transform-origin:50% 60%;animation:acerca 22s ease-in-out infinite alternate}
+@keyframes acerca{from{transform:scale(1)}to{transform:scale(1.04)}}
 .arco::before{content:"";position:absolute;inset:-16px -16px -16px -16px;border:1px solid rgba(205,167,94,.55);border-radius:999px 999px 22px 22px;pointer-events:none}
 .arco::after{content:"";position:absolute;inset:-32px;border:1px solid rgba(205,167,94,.16);border-radius:999px 999px 30px 30px;pointer-events:none}
-.arco .sello{position:absolute;left:-46px;bottom:12%;width:118px;height:118px;border-radius:50%;background:var(--noche);border:1px solid rgba(205,167,94,.5);display:grid;place-items:center;text-align:center;z-index:2}
+.arco .sello{position:absolute;left:-46px;top:3%;width:118px;height:118px;border-radius:50%;background:var(--noche);border:1px solid rgba(205,167,94,.5);display:grid;place-items:center;text-align:center;z-index:2}
 .arco .sello svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 22s linear infinite}
 .arco .sello text{font:600 9.4px var(--body);letter-spacing:.28em;fill:var(--oro)}
 .arco .sello b{font:400 30px/1 var(--display);color:var(--oro-claro)}
@@ -389,7 +389,7 @@ body.cesta-on .wa-flota{opacity:0;pointer-events:none}
       </div>
     </div>
     <div class="arco">
-      <div class="marco"><img src="media/hero-nelly.jpg" alt="Nelly Tobón en su salón de Gros, junto al logo de Nelly Tobón Peluquería y Estética" width="806" height="1254" fetchpriority="high"></div>
+      <div class="marco"><img src="media/hero-nelly.jpg" alt="Nelly Tobón en su salón de Gros, junto al logo de Nelly Tobón Peluquería y Estética" width="1180" height="1836" fetchpriority="high"></div>
       <div class="sello" aria-hidden="true">
         <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#circ">DONOSTIA · SAN SEBASTIÁN · GROS ·</textPath></text></svg>
         <div><b>4,8</b><small>★ Google</small></div>
